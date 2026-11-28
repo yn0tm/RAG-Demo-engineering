@@ -44,3 +44,6 @@ Thumbs.db
 # ==============================
 my_rag_db/
 evaluate_db/
+
+# 本地测试文本
+data/transformer_notes.txt
